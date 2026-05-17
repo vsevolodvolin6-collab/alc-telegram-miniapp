@@ -1,1 +1,3 @@
-# alc-telegram-miniapp
+# ALC MINI APP
+
+Telegram Mini App clicker.
